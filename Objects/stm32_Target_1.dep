@@ -1,0 +1,55 @@
+Dependencies for Project 'stm32', Target 'Target_1': (DO NOT MODIFY !)
+CompilerVersion: 6240000::V6.24::ARMCLANG
+F (.\main.c)(0x692EA1AF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-IF:/keilC/pack/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IF:/keilC/pack/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_-o ./objects/main.o -MMD)
+I (F:\keilC\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h)(0x68EC6F14)
+I (RTE\_Target_1\RTE_Components.h)(0x68ECDE81)
+I (F:\keilC\pack\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm3.h)(0x6890E965)
+I (F:\keilC\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include\system_stm32f10x.h)(0x68EC6F14)
+I (OLED.h)(0x692EA1B7)
+I (SR04.h)(0x6914591C)
+I (RAIN.h)(0x6914592B)
+I (UART.h)(0x6915B742)
+I (RELAY.h)(0x692A9EEB)
+F (.\OLED.c)(0x692EA1B3)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-IF:/keilC/pack/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IF:/keilC/pack/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_-o ./objects/oled.o -MMD)
+I (OLED.h)(0x692EA1B7)
+I (F:\keilC\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h)(0x68EC6F14)
+I (RTE\_Target_1\RTE_Components.h)(0x68ECDE81)
+I (F:\keilC\pack\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm3.h)(0x6890E965)
+I (F:\keilC\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include\system_stm32f10x.h)(0x68EC6F14)
+F (.\OLED.h)(0x692EA1B7)()
+F (.\SR04.c)(0x69246C21)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-IF:/keilC/pack/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IF:/keilC/pack/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_-o ./objects/sr04.o -MMD)
+I (SR04.h)(0x6914591C)
+I (F:\keilC\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h)(0x68EC6F14)
+I (RTE\_Target_1\RTE_Components.h)(0x68ECDE81)
+I (F:\keilC\pack\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm3.h)(0x6890E965)
+I (F:\keilC\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include\system_stm32f10x.h)(0x68EC6F14)
+I (OLED.h)(0x692EA1B7)
+F (.\SR04.h)(0x6914591C)()
+F (.\RAIN.c)(0x69145931)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-IF:/keilC/pack/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IF:/keilC/pack/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_-o ./objects/rain.o -MMD)
+I (RAIN.h)(0x6914592B)
+I (F:\keilC\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h)(0x68EC6F14)
+I (RTE\_Target_1\RTE_Components.h)(0x68ECDE81)
+I (F:\keilC\pack\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm3.h)(0x6890E965)
+I (F:\keilC\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include\system_stm32f10x.h)(0x68EC6F14)
+F (.\RAIN.h)(0x6914592B)()
+F (.\UART.c)(0x692C12B7)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-IF:/keilC/pack/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IF:/keilC/pack/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_-o ./objects/uart.o -MMD)
+I (UART.h)(0x6915B742)
+I (F:\keilC\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h)(0x68EC6F14)
+I (RTE\_Target_1\RTE_Components.h)(0x68ECDE81)
+I (F:\keilC\pack\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm3.h)(0x6890E965)
+I (F:\keilC\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include\system_stm32f10x.h)(0x68EC6F14)
+F (.\UART.h)(0x6915B742)()
+F (.\RELAY.c)(0x692E8DA1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-IF:/keilC/pack/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IF:/keilC/pack/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_-o ./objects/relay.o -MMD)
+I (RELAY.h)(0x692A9EEB)
+I (F:\keilC\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h)(0x68EC6F14)
+I (RTE\_Target_1\RTE_Components.h)(0x68ECDE81)
+I (F:\keilC\pack\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm3.h)(0x6890E965)
+I (F:\keilC\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include\system_stm32f10x.h)(0x68EC6F14)
+F (.\RELAY.h)(0x692A9EEB)()
+F (RTE/Device/STM32F103C8/RTE_Device.h)(0x68EC6F14)()
+F (RTE/Device/STM32F103C8/startup_stm32f10x_md.s)(0x68EC6F14)(--target=arm-arm-none-eabi -mcpu=cortex-m3 -masm=auto  -Wa,armasm,--diag_suppress=A1950W -c-gdwarf-4 -Wa,armasm,--pd,"__EVAL SETA 1"-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-IF:/keilC/pack/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IF:/keilC/pack/Keil/STM32F1xx_DFP/2.4.1/Device/Include-Wa,armasm,--pd,"__UVISION_VERSION SETA 543" -Wa,armasm,--pd,"STM32F10X_MD SETA 1" -Wa,armasm,--pd,"_RTE_ SETA 1"-o ./objects/startup_stm32f10x_md.o)
+F (RTE/Device/STM32F103C8/system_stm32f10x.c)(0x68EC6F14)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/Device/STM32F103C8-I./RTE/_Target_1-IF:/keilC/pack/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IF:/keilC/pack/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_-o ./objects/system_stm32f10x.o -MMD)
+I (F:\keilC\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include\stm32f10x.h)(0x68EC6F14)
+I (RTE\_Target_1\RTE_Components.h)(0x68ECDE81)
+I (F:\keilC\pack\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm3.h)(0x6890E965)
+I (F:\keilC\pack\Keil\STM32F1xx_DFP\2.4.1\Device\Include\system_stm32f10x.h)(0x68EC6F14)
